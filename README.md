@@ -190,5 +190,4 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=otuekongakpan&theme=transparent&hide_border=true&ring=46E3B7&fire=46E3B7&currStreakLabel=46E3B7&sideLabels=8B949E&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=otuekongakpan&layout=compact&theme=transparent&hide_border=true&title_color=46E3B7&text_color=C9D1D9" alt="Top Languages" />
 </div>
